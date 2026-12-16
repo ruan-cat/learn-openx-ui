@@ -1,16 +1,19 @@
 {
-  "name": "temp-pkg",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "devDependencies": {
-    "@openx-rc/shared": "workspace:^",
-    "@types/node": "^20.12.12"
-  }
+	"name": "temp-pkg",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"engines": {
+		"node": ">=24.24.0"
+	},
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devDependencies": {
+		"@openx-rc/shared": "workspace:^",
+		"@types/node": "^20.12.12"
+	}
 }
