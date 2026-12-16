@@ -1,10 +1,13 @@
 {
-  "name": "@openx-rc/docs",
-  "private": true,
-  "scripts": {
-    "dev": "echo dev",
-    "build": "echo build"
-  },
-  "dependencies": {},
-  "devDependencies": {}
+	"name": "@openx-rc/docs",
+	"private": true,
+	"engines": {
+		"node": ">=24.24.0"
+	},
+	"scripts": {
+		"dev": "echo dev",
+		"build": "echo build"
+	},
+	"dependencies": {},
+	"devDependencies": {}
 }

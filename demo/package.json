@@ -1,17 +1,20 @@
 {
-  "name": "@openx-rc/demo",
-  "private": true,
-  "version": "0.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "vue-tsc && vite build",
-    "preview": "vite preview"
-  },
-  "devDependencies": {
-    "vue-tsc": "^2.0.6"
-  },
-  "dependencies": {
-    "@openx-rc/ui": "workspace:^"
-  }
+	"name": "@openx-rc/demo",
+	"private": true,
+	"version": "0.0.0",
+	"type": "module",
+	"engines": {
+		"node": ">=24.24.0"
+	},
+	"scripts": {
+		"dev": "vite",
+		"build": "vue-tsc && vite build",
+		"preview": "vite preview"
+	},
+	"devDependencies": {
+		"vue-tsc": "^2.0.6"
+	},
+	"dependencies": {
+		"@openx-rc/ui": "workspace:^"
+	}
 }

@@ -1,47 +1,50 @@
 {
-  "name": "@openx-rc/input",
-  "version": "1.0.0",
-  "description": "",
-  "scripts": {
-    "build": "vite build",
-    "test": "echo test"
-  },
-  "devDependencies": {
-    "@types/lodash-es": "^4.17.12"
-  },
-  "dependencies": {
-    "@openx-rc/shared": "workspace:^"
-  },
-  "peerDependencies": {
-    "vue": ">=3.0.0"
-  },
-  "keywords": [
-    "vue",
-    "ui",
-    "component library"
-  ],
-  "author": "OpenX",
-  "license": "MIT",
-  "homepage": "https://github.com/gkn1234/openx-ui/blob/master/README.md",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/gkn1234/openx-ui.git"
-  },
-  "bugs": {
-    "url": "https://github.com/gkn1234/openx-ui/issues"
-  },
-  "main": "./dist/openx-rc-input.umd.js",
-  "module": "./dist/openx-rc-input.mjs",
-  "types": "./dist/src/index.d.ts",
-  "exports": {
-    ".": {
-      "require": "./dist/openx-rc-input.umd.js",
-      "import": "./dist/openx-rc-input.mjs",
-      "types": "./dist/src/index.d.ts"
-    }
-  },
-  "files": [
-    "dist",
-    "README.md"
-  ]
+	"name": "@openx-rc/input",
+	"version": "1.0.0",
+	"description": "",
+	"engines": {
+		"node": ">=24.24.0"
+	},
+	"scripts": {
+		"build": "vite build",
+		"test": "echo test"
+	},
+	"devDependencies": {
+		"@types/lodash-es": "^4.17.12"
+	},
+	"dependencies": {
+		"@openx-rc/shared": "workspace:^"
+	},
+	"peerDependencies": {
+		"vue": ">=3.0.0"
+	},
+	"keywords": [
+		"vue",
+		"ui",
+		"component library"
+	],
+	"author": "OpenX",
+	"license": "MIT",
+	"homepage": "https://github.com/gkn1234/openx-ui/blob/master/README.md",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/gkn1234/openx-ui.git"
+	},
+	"bugs": {
+		"url": "https://github.com/gkn1234/openx-ui/issues"
+	},
+	"main": "./dist/openx-rc-input.umd.js",
+	"module": "./dist/openx-rc-input.mjs",
+	"types": "./dist/src/index.d.ts",
+	"exports": {
+		".": {
+			"require": "./dist/openx-rc-input.umd.js",
+			"import": "./dist/openx-rc-input.mjs",
+			"types": "./dist/src/index.d.ts"
+		}
+	},
+	"files": [
+		"dist",
+		"README.md"
+	]
 }
